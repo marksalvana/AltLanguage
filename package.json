@@ -1,8 +1,12 @@
 {
-  "name": "shape-translator",
+  "name": "altlanguage",
   "version": "0.1.0",
   "private": true,
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/marksalvana/AltLanguage.git"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",

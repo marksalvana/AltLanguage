@@ -1,4 +1,4 @@
-# Shape translator
+# AltLanguage (Shape translator)
 
 Translates English into a language of shapes, and shapes back into English. Built with Next.js (App Router) and TypeScript.
 
