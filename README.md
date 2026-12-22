@@ -33,3 +33,7 @@ npm run build    # production build
 2. Add `{ href: "/quiz", label: "Quiz" }` to `NAV` in `components/SiteHeader.tsx`.
 
 Reuse `Shape`, `Glyph` and the helpers in `lib/shapes.ts`, so every page uses the same alphabet.
+
+## License
+
+[MIT](LICENSE) © 2026 Mark Salvana
